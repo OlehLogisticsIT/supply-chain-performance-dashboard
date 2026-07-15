@@ -12,7 +12,7 @@ This project provides a comprehensive overview of logistics and supply chain per
 * Developed an interactive Power BI dashboard featuring freight cost analysis, delay mapping, and carrier performance benchmarking.
 
 ## 📸 Dashboard Preview
-![Dashboard Preview](assets/dashboard_preview.png)
+![Dashboard Preview](dashboard_preview.png)
 
 ## Repository Structure
 * `/sql` - Contains the SQL queries used to extract and prepare the dataset.
